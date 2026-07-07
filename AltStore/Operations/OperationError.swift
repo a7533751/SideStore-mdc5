@@ -156,6 +156,8 @@ extension MinimuxerError: LocalizedError {
             return NSLocalizedString("Unable to manage profiles on the device", comment: "")
         case .ProfileRemove:
             return NSLocalizedString("Unable to manage profiles on the device", comment: "")
+        @unknown default:
+            return NSLocalizedString("An unknown minimuxer error occurred.", comment: "")
         }
     }
     
