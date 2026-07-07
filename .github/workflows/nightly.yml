@@ -15,8 +15,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: 'macos-12'
-            version: '14.2'
+          - os: 'macos-15'
+            version: '16.4'
 
     runs-on: ${{ matrix.os }}
     steps:
